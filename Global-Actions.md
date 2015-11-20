@@ -1,5 +1,4 @@
-# Global Actions
-## Introduction
+# Introduction
 Ever want to have the same action available in every dialog statement? The prime example is a a Help->About TopMenu option that is fairly standard in most Windows applications. Other examples include help functionality, wizards, debugging tools, as well as an ON IDLE timeout, that you want available throughout your application, but you don't want to have to manually code them into every 4gl dialog statement.
 
 There is an enhancement request for such functionality (quote Bz559 when talking to your local support)
@@ -8,7 +7,7 @@ In the interim, the following is a technique I used to implement what I called '
 
 This technique was relatively easy to implement and uses the built-in pre-processor in the Genero compiler
 
-## Details
+# Details
 At the top of every .4gl file, if you don't already, add a line to include a file
   `&include "my_include_file.4gl"`
 In this file, add a definition like so ...
