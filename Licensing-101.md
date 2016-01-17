@@ -6,7 +6,7 @@
 * Development - Allows you to compile (fglcomp) and execute (fglrun) a Genero program
 * Deployment - Allows you to execute (fglrun) a Genero program
 
-##Types of License Variation
+##Other Types of License Variation
 * Evaluation / Demo - Date limited, will not allow compilation or execution after a certain date.
 * Backup / Disaster Recovery - Intended for use on a backup/high availability server.  Should not be used for a training/QA server
 
@@ -40,6 +40,13 @@ _(you may also need to reactivate if some hardware changes on the server, or dir
 * If CPU license installed is too small for server, license will fallback to 100 users per number of CPU's specified in license - install a 4 CPU license on 8 CPU server, this will fallback to be a 400 user license
 * Consider virtualization - a 4 CPU server that is both a database and Genero applications will require a 4 CPU license.  If you virtualize this same server to a 2 CPU server for the database and a 2 CPU server for the application, this will require a 2 CPU license.
 
+## License Variations
+
+(Licensing can be an imprecise science.  There are some exceptions where we are prepared to work with you to come to a fair and sound commercial decision)
+
+* 3-1 License - If you use a non Genero program as your main menu then a difference between desktop and web front-ends, is that your desktop programs will not consume additional licenses whilst your web programs will consume an additional license.  A 3-1 license allows you to pay for X licenses, but in actual fact receive 3X licenses.  This is based on the assumption that your average user will launch 3 Genero programs from this portal and using desktop only 1 license would be consumed, whilst with web 3 licenses will be consumed
+
+* ??? License - some servers when they virtualize alter some of the values that are used to check that the license is being used on the server that it is installed on.  It is possible to get a license that omits the checks against these values.  This is known to occur with Solaris Zones.
 
 
 
