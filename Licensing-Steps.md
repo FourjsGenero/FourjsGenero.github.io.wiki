@@ -25,7 +25,7 @@ Your screen output should be similar (directory product is installed in may vary
 
 ## 2.Installing a Temporary License
 
-Set the [minimum environment](1setting-the-environment) 
+Set the [minimum environment](#1setting-the-environment) 
 
 Execute the following command
 `fglWrt -l <LICENSE NUMBER>`
@@ -69,7 +69,7 @@ When you first purchase a Genero license, you will receive the maintenance key i
 
 After that, every year, sometime after you have received and paid the maintenance invoice, goto the following link https://www.4js.com/en/support/registration#maintenance and enter your details into the "Online Maintenance" form.  The web form will output your new maintenance key
 
-Set the [minimum environment](1setting-the-environment) 
+Set the [minimum environment](#1setting-the-environment) 
 
 Enter the following command 
 
@@ -87,7 +87,7 @@ You should have previously installed the license temporarily and be given an INS
 
 Goto the following website https://www.4js.com/en/support/registration#online_registration, enter your LICENSE NUMBER, LICENSE KEY, INSTALLATION NUMBER, and receive in return the INSTALLATION KEY.
 
-Set the [minimum environment](1setting-the-environment) 
+Set the [minimum environment](#1setting-the-environment) 
 
 Enter the following command to activate your license.
 
@@ -107,7 +107,7 @@ Alternatively if your server is connected to the internet you can enter the foll
 
 ##5. Checking
 
-Set the [minimum environment](1setting-the-environment) and run the following script to check the license
+Set the [minimum environment](#1setting-the-environment) and run the following script to check the license
 
     fglWrt -a info license
 
