@@ -105,6 +105,21 @@ Alternatively if your server is connected to the internet you can enter the foll
 
     Do you want to obtain the installation key using HTTP ? (y/n) y
 
+##5. Checking
+
+After setting the minimum environment, run the following script to check the license
+
+fglWrt -a info license
+
+## Using FourJs License Manager
+
+If you are using FourJs License Manager, the steps to license a license are very similar.  The main differences are 
+* The product will be installed in a different directory
+* It will contain the script envflm and not envcomp to set the minimum environment
+* The command used is flmprg and not fglWrt
+* When using the -m argument to enter maintenance key, you have to specify the license number so that the maintenance key is assigned to the correct license
+* There is no auto option to enter the installation key and maintenance key
+
 ## What can go wrong
 
 * A license may only be formally activated a limited number of times.  You will get a message similar to "The number of licensing requests is over".  You will need to apply for a new activation key request (the form at the bottom of this page https://www.4js.com/en/support/registration)
