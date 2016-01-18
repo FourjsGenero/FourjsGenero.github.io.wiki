@@ -6,7 +6,7 @@ If using Genero Studio, there is a GUI tool that does the equivalent of these st
 
 Before executing any licensing steps, you should follow the "Setting the Environment" step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
 
-## Setting the Environment 
+## 1. Setting the Environment 
 
 You should do all steps as the user that you use to install the Genero FGL product.  I suggest you have a user named "fourjs" or "genero" and use that to install and license the Genero products on your server(s)
 
@@ -23,7 +23,7 @@ Your screen output should be similar (directory product is installed in may vary
     >$ echo $FGLDIR
     /opt/fourjs/fgl/3.00.03
 
-## Installing a Temporary License
+## 2.Installing a Temporary License
 
 Set the minimum environment as per above
 
@@ -58,12 +58,12 @@ Your screen output should be similar to ...
     
 You have two steps remaining.
 
-Before you can a program, you will need to enter the maintenance key
+Before you can a program, you will need to [enter the maintenance key](#3. Entering the Maintenance Key)
 
 Within the next 30 days you will also need to formally activate the license
 
 
-## Entering the Maintenance Key
+## 3.Entering the Maintenance Key
 
 When you first purchase a Genero license, you will receive the maintenance key in the initial e-mail
 
@@ -81,7 +81,7 @@ Alternatively if your server is connected to the internet you can enter the foll
 
 (One tip is to set up a cron job to run fglWrt -m auto twice a month)
 
-## Activating a Temporary License
+## 4.Activating a Temporary License
 
 You should have previously installed the license temporarily and be given an INSTALLATION NUMBER
 
@@ -121,3 +121,4 @@ Alternatively if your server is connected to the internet you can enter the foll
 * Environment not set correctly.  From support desk, one of the more common things is to not have the environment set correctly, and so you are not licensing the product you think you are.  Look at FGLDIR, PATH, LD_LIBRARY_PATH, and verify that these are pointing where you think they are, and are not pointing at another installation of Genero.
 
 * If trying to use the automatic options to read maintenance key and installation key from our servers, you may need to enter proxy details if you are behind a proxy
+
