@@ -58,9 +58,9 @@ Your screen output should be similar to ...
     
 You have two steps remaining.
 
-Before you can a program, you will need to [enter the maintenance key](#3. Entering the Maintenance Key)
+Before you can a program, you will need to [enter the maintenance key](#3entering-the-maintenance-key)
 
-Within the next 30 days you will also need to formally activate the license
+Within the next 30 days you will also need to formally [activate the license](#4activating-a-temporary-license)
 
 
 ## 3.Entering the Maintenance Key
@@ -121,4 +121,3 @@ Alternatively if your server is connected to the internet you can enter the foll
 * Environment not set correctly.  From support desk, one of the more common things is to not have the environment set correctly, and so you are not licensing the product you think you are.  Look at FGLDIR, PATH, LD_LIBRARY_PATH, and verify that these are pointing where you think they are, and are not pointing at another installation of Genero.
 
 * If trying to use the automatic options to read maintenance key and installation key from our servers, you may need to enter proxy details if you are behind a proxy
-
