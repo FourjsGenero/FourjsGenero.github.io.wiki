@@ -109,7 +109,19 @@ Alternatively if your server is connected to the internet you can enter the foll
 
 After setting the minimum environment, run the following script to check the license
 
-fglWrt -a info license
+    fglWrt -a info license
+
+You will get output similar to the following ....
+
+    License      : TAB#ABCD1234
+    Product      : Four Js Universal Compiler
+    Type         : Development version
+    Users        : 10
+    Extension(s) :
+            - Open Database Interface
+    Warning! This is a temporary license, installation number is 'MNOPQRSTUVWX'.
+    This temporary installation will expire in 22 day(s).
+    End of maintenance date: 2016/12/31 (Year/Month/Day).
 
 ## Using FourJs License Manager
 
