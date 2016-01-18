@@ -4,7 +4,7 @@ These steps apply if you are NOT using FourJs License Manager (FLM).  Refer [her
 
 If using Genero Studio, there is a GUI tool that does the equivalent of these steps.  You should still be familiar with these steps as you will need to use them at end-user sites where you do not install Genero Studio.  Having an understanding of these steps will also help you trouble-shoot the GUI tool if required.
 
-Before executing any licensing steps, you should follow the [Setting the Environment](1-setting-the-environment) step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
+Before executing any licensing steps, you should follow the [Setting the Environment](#1-setting-the-environment) step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
 
 ## 1.Setting the Environment 
 
