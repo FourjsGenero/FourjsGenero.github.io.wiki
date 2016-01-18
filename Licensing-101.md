@@ -12,11 +12,18 @@ _(Note: fglform is not licensed)_
 * Evaluation / Demo - Date limited, will not allow compilation or execution after a certain date.
 * Backup / Disaster Recovery - Intended for use on a backup/high availability server.  Should not be used for a training/QA server
 
+
+## Activating a License
+* This is the formal process of installing a license on your server and telling us that you have installed the license
+
 ##When do I need to reactivate a license?
 * The server Genero is installed on changes - DO NOT expect to copy our licensed software from one server to another server and expect it to function
 * The directory of the Genero installation changes - DO NOT expect to copy our licensed software from one directory to another directory and expect it to function 
 
 _(Note: you may also need to reactivate if some hardware changes on the server, or directory inode structure changes, or a major patch of the kernel occurs etc)_
+
+## Number of times a license can be activated
+* There is a limit on the number of times a license number/key combination may be activated.  If you hit the limit, there is a process whereby you need to get a new license key. 
 
 ##Temporary Licenses
 * When installing a Genero license, a license will first be installed temporarily.  You then have 30 days to formally activate the license
