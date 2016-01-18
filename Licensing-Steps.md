@@ -1,12 +1,12 @@
 ## Introduction
 
-These steps apply if you are NOT using FourJs License Manager. 
+These steps apply if you are NOT using FourJs License Manager (FLM).  Refer [here](#using-fourjs-license-manager) for differences if using FLM
 
 If using Genero Studio, there is a GUI tool that does the equivalent of these steps.  You should still be familiar with these steps as you will need to use them at end-user sites where you do not install Genero Studio.  Having an understanding of these steps will also help you trouble-shoot the GUI tool if required.
 
-Before executing any licensing steps, you should follow the "Setting the Environment" step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
+Before executing any licensing steps, you should follow the [Setting the Environment](1-setting-the-environment) step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
 
-## 1. Setting the Environment 
+## 1.Setting the Environment 
 
 You should do all steps as the user that you use to install the Genero FGL product.  I suggest you have a user named "fourjs" or "genero" and use that to install and license the Genero products on your server(s)
 
@@ -25,7 +25,7 @@ Your screen output should be similar (directory product is installed in may vary
 
 ## 2.Installing a Temporary License
 
-Set the minimum environment as per above
+Set the [minimum environment](1-setting-the-environment) 
 
 Execute the following command
 `fglWrt -l <LICENSE NUMBER>`
@@ -69,7 +69,7 @@ When you first purchase a Genero license, you will receive the maintenance key i
 
 After that, every year, sometime after you have received and paid the maintenance invoice, goto the following link https://www.4js.com/en/support/registration#maintenance and enter your details into the "Online Maintenance" form.  The web form will output your new maintenance key
 
-Set the minimum environment as per above.
+Set the [minimum environment](1-setting-the-environment) 
 
 Enter the following command 
 
@@ -87,7 +87,7 @@ You should have previously installed the license temporarily and be given an INS
 
 Goto the following website https://www.4js.com/en/support/registration#online_registration, enter your LICENSE NUMBER, LICENSE KEY, INSTALLATION NUMBER, and receive in return the INSTALLATION KEY.
 
-Set the minimum environment as per above.
+Set the [minimum environment](1-setting-the-environment) 
 
 Enter the following command to activate your license.
 
@@ -107,7 +107,7 @@ Alternatively if your server is connected to the internet you can enter the foll
 
 ##5. Checking
 
-After setting the minimum environment, run the following script to check the license
+Set the [minimum environment](1-setting-the-environment) and run the following script to check the license
 
     fglWrt -a info license
 
