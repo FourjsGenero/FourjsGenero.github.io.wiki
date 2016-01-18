@@ -4,9 +4,9 @@ These steps apply if you are NOT using FourJs License Manager (FLM).  Refer [her
 
 If using Genero Studio, there is a GUI tool that does the equivalent of these steps.  You should still be familiar with these steps as you will need to use them at end-user sites where you do not install Genero Studio.  Having an understanding of these steps will also help you trouble-shoot the GUI tool if required.
 
-Before executing any licensing steps, you should follow the [Setting the Environment](#1-setting-the-environment) step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
+Before executing any licensing steps, you should follow the [Setting the Environment](#setting-the-environment) step below to ensure that the environment is set correctly and you are licensing the installation you think you are.
 
-## 1.Setting the Environment 
+## Setting the Environment 
 
 You should do all steps as the user that you use to install the Genero FGL product.  I suggest you have a user named "fourjs" or "genero" and use that to install and license the Genero products on your server(s)
 
@@ -23,9 +23,9 @@ Your screen output should be similar (directory product is installed in may vary
     >$ echo $FGLDIR
     /opt/fourjs/fgl/3.00.03
 
-## 2.Installing a Temporary License
+## Installing a Temporary License
 
-Set the [minimum environment](#1setting-the-environment) 
+Set the [minimum environment](#setting-the-environment) 
 
 Execute the following command
 `fglWrt -l <LICENSE NUMBER>`
@@ -58,18 +58,18 @@ Your screen output should be similar to ...
     
 You have two steps remaining.
 
-Before you can a program, you will need to [enter the maintenance key](#3entering-the-maintenance-key)
+Before you can run a program, you will need to [enter the maintenance key](#entering-the-maintenance-key)
 
-Within the next 30 days you will also need to formally [activate the license](#4activating-a-temporary-license)
+Within the next 30 days you will also need to formally [activate the license](#activating-a-temporary-license)
 
 
-## 3.Entering the Maintenance Key
+## Entering the Maintenance Key
 
 When you first purchase a Genero license, you will receive the maintenance key in the initial e-mail
 
 After that, every year, sometime after you have received and paid the maintenance invoice, goto the following link https://www.4js.com/en/support/registration#maintenance and enter your details into the "Online Maintenance" form.  The web form will output your new maintenance key
 
-Set the [minimum environment](#1setting-the-environment) 
+Set the [minimum environment](#setting-the-environment) 
 
 Enter the following command 
 
@@ -81,7 +81,7 @@ Alternatively if your server is connected to the internet you can enter the foll
 
 (One tip is to set up a cron job to run fglWrt -m auto twice a month)
 
-## 4.Activating a Temporary License
+## Activating a Temporary License
 
 You should have previously installed the license temporarily and be given an INSTALLATION NUMBER
 
@@ -105,7 +105,7 @@ Alternatively if your server is connected to the internet you can enter the foll
 
     Do you want to obtain the installation key using HTTP ? (y/n) y
 
-##5. Checking
+## Checking
 
 Set the [minimum environment](#1setting-the-environment) and run the following script to check the license
 
