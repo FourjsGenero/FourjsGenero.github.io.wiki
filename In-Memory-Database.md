@@ -29,3 +29,6 @@ If you want to try a quick example for yourself, try this code with Genero 3.0
 
         DISPLAY l_count
      END MAIN
+
+
+I would encourage you to learn this syntax and use it if you ever need to send code samples to support where you need some database but don't need your entire database.
