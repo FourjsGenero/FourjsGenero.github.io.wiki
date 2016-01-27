@@ -14,4 +14,4 @@ Genero Version | Release Date | Windows Version | iPhone Version
 2.5            | Nov 2013     | Windows 8.1     | iPhone 5S
 3.0            | Dec 2015     | Windows 10      | iPhone 6S Plus
 
-The point I am trying to make is if you install 2.1 onto a new site, would you install Windows Vista onto a new PC at that site, and would you give them an iPhone 1?.  So just as Apple and Windows have made changes and improvements to their products over time so have we, and by not habitually using our newer versions you are missing out on those changes and improvements.
+The point I want to make is if you install 2.1 onto a new site, would you install Windows Vista onto a new PC at that site, and would you give them an iPhone 1?.  So just as Apple and Windows have made changes and improvements to their products over time so have we, and by not habitually using our newer versions you are missing out on those changes and improvements.
